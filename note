@@ -1,0 +1,16 @@
+Functions Idea
+- Create Account
+- Login
+- History
+- Calculating:
+    Add(+), Subtract(-), Multiple(*), Divide(/),
+    square(x^2), cube(x^3), power(x^n), inverse(x^-)
+    squareRoot(√x), cubeRoot(∛x), root(𝑦 )
+    sinx(sin), cosx(cos), tanx(tan)
+    asinx(sin^-1), acosx(cos^-1), atanx(tan^-1)
+    randomNumber(RandNum), triangleNumber(x∆), factorial(x!), π(pi),
+    logx(log), e^x(e), lnx(ln)
+    clear(C), allClear(AC), delete(DEL)
+- Number Pad: 0 - 9
+- Symbol:
+    !, ., (, ), %
